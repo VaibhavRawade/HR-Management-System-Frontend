@@ -1,0 +1,93 @@
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background: #eef1f5;
+    overflow-x: hidden;   /* hide horizontal scroll */
+}
+
+/* DASHBOARD CARDS */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* responsive 4 cards max */
+    gap: 15px;  /* smaller gap to fit better */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* CARD BASE */
+.card {
+    position: relative;
+    padding: 15px;       /* smaller padding */
+    min-height: 100px;    /* reduced height */
+    border-radius: 16px;
+    color: white;
+    overflow: hidden;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    width: 80px;       /* smaller circle */
+    height: 80px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    top: -10px;
+    right: -10px;
+}
+
+.card h3 { font-size: 14px; opacity: 0.9; }
+.card p { font-size: 22px; font-weight: bold; margin-top: 8px; }
+
+.blue { background: linear-gradient(135deg, #3b82f6, #1e3a8a); }
+.orange { background: linear-gradient(135deg, #f97316, #c2410c); }
+.green { background: linear-gradient(135deg, #22c55e, #166534); }
+.purple { background: linear-gradient(135deg, #8b5cf6, #4c1d95); }
+
+.card-icon { font-size: 24px; opacity: 0.8; }
+
+/* DASHBOARD TABLE */
+.dashboard-table {
+    width: 100%;
+    margin: 20px 0;
+    box-sizing: border-box;
+    overflow-x: hidden;  /* hide horizontal scrollbar */
+}
+
+.dashboard-table table {
+    width: 100%;
+    table-layout: fixed;  /* ensures table doesn't overflow */
+    border-collapse: collapse;
+    word-wrap: break-word;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+    padding: 8px;           /* smaller padding */
+    font-size: 13px;        /* smaller font */
+    text-align: left;
+    color: black;
+}
+
+.dashboard-table th {
+    background: #d1d5db;    /* optional: gray header */
+}
+
+/* optional: responsive for very small screens */
+@media (max-width: 768px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+
+    .card p { font-size: 18px; }
+    .card h3 { font-size: 12px; }
+}

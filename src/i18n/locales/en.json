@@ -1,0 +1,346 @@
+{
+  "app_name": "Company Management System",
+  "logout": "Logout",
+  "role": { "EMPLOYEE": "Employee", "HR": "HR", "ADMIN": "Admin" },
+  "mobile_label": "Mobile Number",
+  "mobile_placeholder": "Enter Mobile Number",
+  "password_label": "Password",
+  "password_placeholder": "Enter Password",
+  "login_success": "Login successful ✅",
+  "login_failed": "Invalid Username or Password",
+  "server_unreachable": "Server not reachable",
+  "footer_text": "&copy; {{year}} Company Management System",
+  "mobile_invalid": "Mobile number must be exactly 10 digits",
+  "password_required": "Password is required",
+  "server_error": "Server not reachable",
+  "welcome": "Welcome, {{roleName}}",
+  "dashboard": {
+    "totalEmployees": "Total Employees",
+    "totalDepartments": "Total Departments",
+    "totalHRUsers": "Total HR Users",
+    "pendingLeaves": "Pending Leaves",
+    "recentLeaves": "Recent Leaves"
+  },
+  "menu": {
+    "dashboard": "Dashboard",
+    "users": "User",
+    "departments": "Department",
+    "roles": "Role",
+    "leaves": "Leave Type",
+    "employees": "Employees",
+    "applyLeave": "Apply Leave",
+    "myProfile": "My Profile"
+  },
+  "employee": {
+  "department": "Department",
+  "joiningDate": "Joining Date",
+  "totalLeaves": "Total Leaves"
+},
+"leave": {
+  "applyLeave": "Apply Leave",
+  "leaveType": "Leave Type",
+  "selectLeaveType": "Select Leave Type",
+  "fromDate": "From Date",
+  "toDate": "To Date",
+  "reason": "Reason",
+  "reasonPlaceholder": "Enter reason",
+  "applyButton": "Apply Leave",
+  "cancel": "Cancel",
+
+  "success": "Leave applied successfully ✅",
+  "error": "Error applying leave ❌",
+
+  "errors": {
+    "leaveTypeRequired": "Leave type is required",
+    "fromDateRequired": "From date is required",
+    "toDateRequired": "To date is required",
+    "reasonRequired": "Reason is required"
+  }
+},
+"leaveTable": {
+  "leaveType": "Leave Type",
+  "fromDate": "From Date",
+  "toDate": "To Date",
+  "status": "Status",
+  "noRecords": "No Leave Records Found",
+  "errorLoading": "Error loading leave data"
+},
+"status": {
+  "approved": "Approved ✅",
+  "pending": "Pending ⏳",
+  "rejected": "Rejected ❌"
+},
+"pagination": {
+  "prev": "Prev",
+  "next": "Next",
+  "page": "Page",
+  "of": "of"
+},
+"common": {
+  "loading": "Loading..."
+},
+"adminLeave": {
+  "employee": "Employee",
+  "department": "Department",
+  "role": "Role",
+  "status": "Status",
+  "fromDate": "From Date",
+  "toDate": "To Date",
+  "action": "Action",
+  "approve": "Approve",
+
+  "noRecords": "No Leave Records Found",
+  "errorLoading": "Error loading leave data",
+
+  "invalidId": "Invalid leave or employee ID!",
+  "approveSuccess": "Leave approved successfully ✅",
+  "approveError": "Error approving leave ❌"
+},
+"employeeForm": {
+  "name": "Name",
+  "email": "Email (@gmail.com)",
+  "phone": "Phone",
+  "password": "Password",
+  "salary": "Salary",
+  "selectDept": "Select Department",
+  "selectRole": "Select Role",
+  "add": "Add",
+  "update": "Update",
+  "cancel": "Cancel",
+  "added": "Employee Added ✅",
+  "updated": "Employee Updated ✅",
+  "error": "Error saving employee",
+  "onlyLetters": "Only letters allowed",
+  "emailRequired": "Email required",
+  "invalidEmail": "Invalid email",
+  "phoneRequired": "Phone required",
+  "invalidPhone": "Must be 10 digits",
+  "salaryRequired": "Salary required",
+  "invalidSalary": "Invalid salary format",
+  "dateRequired": "Date required"
+},
+"employeeList": {
+  "searchPlaceholder": "Search Employee",
+  "search": "Search",
+  "loading": "Loading...",
+  "name": "Name",
+  "email": "Email",
+  "phone": "Phone",
+  "department": "Department",
+  "role": "Role",
+  "action": "Action",
+  "edit": "Edit",
+  "delete": "Delete",
+  "prev": "Prev",
+  "next": "Next",
+  "page": "Page",
+  "of": "of",
+  "noEmployees": "No Employees Found",
+  "confirmDelete": "Delete this employee?",
+  "deleted": "Deleted successfully ✅",
+  "deleteError": "Error deleting employee",
+  "loadError": "Error loading employees"
+},
+"employeeMaster": {
+  "title": "Employee Master"
+},
+"leaveType": {
+  "name": "Leave Type Name",
+  "code": "Leave Type Code",
+  "description": "Description",
+  "add": "Add",
+  "update": "Update",
+  "cancel": "Cancel",
+  "nameRequired": "Leave Type Name is required",
+  "codeRequired": "Leave Type Code is required",
+  "added": "Leave Type Added ✅",
+  "updated": "Leave Updated ✅",
+  "error": "Error saving leave type"
+},
+"leaveList": {
+    "searchPlaceholder": "Search Leave Type",
+    "search": "Search",
+    "loading": "Loading...",
+
+    "name": "Leave Type Name",
+    "code": "Code",
+    "description": "Description",
+    "status": "Status",
+    "action": "Action",
+
+    "active": "Active ✅",
+    "inactive": "Inactive ❌",
+
+    "edit": "Edit",
+    "delete": "Delete",
+
+    "prev": "Prev",
+    "next": "Next",
+    "page": "Page",
+    "of": "of",
+
+    "noData": "No Leave Types Found",
+    "loadError": "Error loading leave types",
+    "deleteError": "Error deleting leave type",
+    "deleted": "Deleted successfully ✅",
+    "deleteConfirm": "Delete this leave type?"
+  },
+  "leaveTypes": {
+    "titles": "Leave Type Master"
+  },
+  "department": {
+    "name": "Department Name",
+    "code": "Department Code",
+    "add": "Add",
+    "update": "Update",
+    "cancel": "Cancel",
+
+    "nameRequired": "Department name is required",
+    "codeRequired": "Department code is required",
+
+    "added": "Department added successfully ✅",
+    "updated": "Department updated successfully ✅",
+    "error": "Error saving department"
+  },
+   "departmentList": {
+    "searchPlaceholder": "Search Department",
+    "search": "Search",
+    "loading": "Loading...",
+
+    "name": "Department Name",
+    "code": "Code",
+    "status": "Status",
+    "action": "Action",
+
+    "active": "Active ✅",
+    "inactive": "Inactive ❌",
+
+    "edit": "Edit",
+    "delete": "Delete",
+
+    "prev": "Prev",
+    "next": "Next",
+    "page": "Page",
+    "of": "of",
+
+    "noData": "No Departments Found",
+    "loadError": "Error loading departments",
+    "deleteError": "Error deleting department",
+    "deleted": "Deleted successfully ✅",
+    "deleteConfirm": "Delete this department?"
+  },
+  "departments": {
+    "titles": "Department Master"
+  },
+  "roles": {
+    "name": "Role Name",
+    "code": "Role Code",
+    "add": "Add",
+    "update": "Update",
+    "cancel": "Cancel",
+
+    "nameRequired": "Role name is required",
+    "codeRequired": "Role code is required",
+
+    "added": "Role added successfully ✅",
+    "updated": "Role updated successfully ✅",
+    "error": "Error saving role"
+  },
+  "roleList": {
+    "searchPlaceholder": "Search Role",
+    "search": "Search",
+    "loading": "Loading...",
+
+    "name": "Role Name",
+    "code": "Code",
+    "status": "Status",
+    "action": "Action",
+
+    "active": "Active ✅",
+    "inactive": "Inactive ❌",
+
+    "edit": "Edit",
+    "delete": "Delete",
+
+    "prev": "Prev",
+    "next": "Next",
+    "page": "Page",
+    "of": "of",
+
+    "noData": "No Roles Found",
+    "loadError": "Error loading roles",
+    "deleteError": "Error deleting role",
+    "deleted": "Deleted successfully ✅",
+    "deleteConfirm": "Delete this role?"
+  },
+  "roless": {
+    "title": "Role Master"
+  },
+  "user": {
+    "name": "Name",
+    "mobile": "Mobile No",
+    "password": "Password",
+    "email": "Email",
+    "selectRole": "Select Role",
+
+    "add": "Add",
+    "update": "Update",
+    "cancel": "Cancel",
+
+    "title": "User Master",
+
+    "nameRequired": "Name is required",
+    "mobileRequired": "Mobile number required",
+    "mobileInvalid": "Enter valid 10 digit number",
+    "emailRequired": "Email required",
+    "emailInvalid": "Invalid email",
+    "passwordRequired": "Password required",
+    "passwordMin": "Minimum 4 characters required",
+    "roleRequired": "Select role",
+
+    "added": "User added successfully ✅",
+    "updated": "User updated successfully ✅",
+    "error": "Error saving user",
+    "errorLoadRoles": "Error loading roles"
+  },
+  "userList": {
+    "searchPlaceholder": "Search User",
+    "search": "Search",
+    "loading": "Loading...",
+
+    "name": "Name",
+    "mobile": "Mobile",
+    "email": "Email",
+    "role": "Role",
+    "action": "Action",
+
+    "edit": "Edit",
+    "delete": "Delete",
+
+    "prev": "Prev",
+    "next": "Next",
+    "page": "Page",
+    "of": "of",
+
+    "noData": "No Users Found",
+    "loadError": "Error loading users",
+    "deleteError": "Error deleting user",
+    "deleted": "Deleted successfully ✅",
+    "deleteConfirm": "Delete this user?"
+  },
+  "employeeForms": {
+  "imageRequired": "Image is required"
+},
+  "loading": "Loading",
+  "no_employee_found": "No Employee Found",
+  "position": "Position",
+  "phone": "Phone",
+  "email": "Email",
+  "departmentss": "Department",
+  "network_error": "Could not connect to server",
+  "invalid_credentials": "Invalid Mobile or Password",
+  "internal_server_error": "Something went wrong on server",
+  "bad_request": "Bad request",
+  "unknown_error": "Unknown error occurred"
+
+}

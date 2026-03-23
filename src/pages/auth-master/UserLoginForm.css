@@ -1,0 +1,198 @@
+/* Reset and global styles */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    height: 100%;
+    background: linear-gradient(135deg, #146e5e, #ACB6E5);
+}
+
+/* Full page layout */
+.page-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+.header {
+    background: #9d114b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+/* Footer */
+.footer {
+    background: #14050c;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-top: auto; /* sticks to bottom */
+}
+
+/* Main content with form centered */
+.main-content {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  justify-content: flex-start; /* form on left */
+  align-items: center;         
+  position: relative;
+  overflow: hidden;
+}
+
+/* Flex container for image + form */
+.login-container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+/* Left side: form */
+.employee-form {
+  order: 1;
+    border: 1px solid;
+  max-width: 400px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  z-index: 2; /* keep form above image */
+  margin-left: 60px; /* adjust left spacing from screen edge */
+}
+
+
+/* Form header */
+.employee-form h2 {
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Input group wrapper for spacing */
+.input-group {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+.employee-form input {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+
+.employee-form input:focus {
+    border: 1.5px solid #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+    outline: none;
+}
+
+/* Button */
+.employee-form button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    background: linear-gradient(90deg, #9d114b, #eb02b8);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.employee-form button:hover {
+    background: linear-gradient(90deg, #0056b3, #00a1d6);
+    transform: scale(1.03);
+}
+
+/* Message */
+.employee-form p {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Placeholder color */
+.employee-form input::placeholder {
+    color: #aaa;
+}
+
+.login-image {
+  order: 2;
+  position: absolute;
+  top: 0;           /* start at top of page */
+  right: 0;         /* stick to right edge */
+  bottom: 0;        /* stretch to footer */
+  width: 55%;       /* adjust width as needed */
+  height: 100%;
+  z-index: 1;       /* behind form */
+}
+
+/* Right side image */
+.login-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* cover the container */
+  object-position: top right;  /* show top-right part of image */
+}
+
+
+
+/* Mobile responsive: stack form over image */
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+
+  .employee-form {
+    margin-left: 0;
+    max-width: 90%;
+    z-index: 2;
+  }
+
+  .login-image {
+    position: relative;
+    width: 100%;
+    height: 250px;  /* smaller height for mobile */
+  }
+
+  .login-image img {
+    height: 100%;
+    width: 100%;
+  }
+}
+
+
+/* Language toggle button */
+.lang-btn {
+  background-color: #f3f3f3;       /* Blue background */
+  color: #000000;                     /* White text */
+  border: none;                    /* Remove default border */
+  border-radius: 5px;              /* Rounded corners */
+  padding: 10px 20px;               /* Space inside button */
+  font-size: 14px;                  /* Text size */
+  cursor: pointer;                 /* Pointer on hover */
+  transition: all 0.2s ease-in-out; /* Smooth hover effect */
+  margin-left: 10px;               /* Space from other elements */
+}
+
+.lang-btn:hover {
+  background-color: #00b39b;       /* Darker blue on hover */
+  transform: scale(1.05);          /* Slightly enlarge button */
+}
+
+  

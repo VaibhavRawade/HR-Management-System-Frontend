@@ -1,0 +1,250 @@
+/* ===== PAGE LAYOUT ===== */
+.master-container {
+    padding: 20px;
+    margin-left: 0;          /* ❗ remove extra space */
+    width: 100%;
+}
+/* ===== TITLE ===== */
+.master-title {
+font-size: 22px;
+font-weight: bold;
+margin-bottom: 20px;
+background-color: transparent; /* removed aqua */
+}
+
+/* ===== MAIN FLEX LAYOUT ===== */
+.master-content {
+display: flex;
+gap: 25px;
+align-items: flex-start;
+}
+
+/* ===== LEFT SIDE (FORM CARD) ===== */
+.master-card {
+flex: 0 0 350px; /* fixed width */
+background: #fff;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+margin: 0; /* removed auto center */
+}
+
+/* ===== RIGHT SIDE (LIST CARD) ===== */
+.master-list-card {
+flex: 1; /* take remaining space */
+background: #fff;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== FORM ===== */
+.master-form-container {
+border: 1px solid #ccc; /* fixed typo */
+padding: 20px;
+border-radius: 10px;
+background-color: #fdfcfc;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+margin-bottom: 20px;
+}
+
+.master-form {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+.master-form input,
+.master-form select {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 6px;
+}
+
+.master-form button {
+padding: 8px 14px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+background-color: #007bff;
+color: white;
+}
+
+.master-form button:hover {
+background-color: #0056b3;
+}
+
+/* ===== BUTTON GROUP ===== */
+.form-buttons {
+display: flex;
+gap: 10px;
+}
+
+.form-buttons button {
+flex: 1;
+}
+
+.master-form .cancel-form-button {
+background-color: #f80019;
+color: white;
+}
+
+.master-form .cancel-form-button:hover {
+background-color: red;
+}
+
+/* ===== SEARCH ===== */
+.master-search {
+margin-bottom: 15px;
+display: flex;
+gap: 10px;
+flex-wrap: wrap;
+}
+
+.master-search input {
+padding: 8px;
+width: 250px;
+max-width: 100%;
+}
+
+.master-search button {
+padding: 8px 12px;
+cursor: pointer;
+}
+
+/* ===== TABLE ===== */
+.master-table-container {
+width: 100%;
+overflow-x: auto;
+}
+
+.master-table {
+width: 100%;
+border-collapse: collapse;
+background: white;
+min-width: 600px;
+  border: 1px solid #070606; /* outer border */
+}
+
+.master-table th {
+background: #007bff;
+color: white;
+padding: 10px;
+border: 1px solid #080808;
+}
+
+.master-table td {
+border: 1px solid #ddd;
+padding: 10px;
+text-align: center;
+border: 1px solid #111111;
+}
+
+.master-table tr:hover {
+background: #f5f5f5;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.master-table button {
+margin: 1px 5px;
+padding: 5px 10px;
+cursor: pointer;
+}
+
+/* ===== PAGINATION ===== */
+.master-pagination {
+margin-top: 15px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 15px;
+}
+
+.master-pagination button {
+padding: 6px 12px;
+cursor: pointer;
+}
+
+/* ===== 📱 MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+.master-container {
+    margin-left: 0;
+    padding: 10px;
+}
+
+.master-content {
+    flex-direction: column;
+}
+
+.master-card,
+.master-list-card {
+    width: 100%;
+}
+
+.master-search {
+    flex-direction: column;
+}
+
+.master-pagination {
+    flex-direction: column;
+    gap: 10px;
+}
+
+}
+
+/* ===== 💻 TABLET ===== */
+@media (max-width: 1024px) {
+.master-container {
+margin-left: 180px;
+}
+}
+
+/* ===== SIDEBAR COLLAPSE SUPPORT ===== */
+.master-container.full {
+margin-left: 70px;
+}
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: -8px;
+}
+
+.UpdateButton {
+    background: linear-gradient(135deg, #fed54f, #feed00);
+    color: black;
+    border: 1px solid black;
+    margin-bottom: 6px; /* small space below update */
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 200, 0, 0.3);
+}
+
+.UpdateButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(255, 200, 0, 0.4);
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+.DeleteButton {
+    background: linear-gradient(135deg, #ca002f, #ff4b2b);
+    color: white;
+    border: 1px solid black; /* fixed */
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px; /* 👈 space above delete button */
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(248, 0, 25, 0.3);
+}
+
+.DeleteButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(248, 0, 25, 0.4);
+    background: linear-gradient(135deg, #ff6a6a, #ff0000);
+}

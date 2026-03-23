@@ -1,0 +1,355 @@
+{
+  "app_name": "कंपनी व्यवस्थापन प्रणाली",
+  "login": "लॉगिन",
+  "logout": "बाहेर पडा",
+  "role": {
+    "EMPLOYEE": "कर्मचारी",
+    "HR": "मानव संसाधन",
+    "ADMIN": "प्रशासक"
+  },
+  "mobile_label": "मोबाइल नंबर",
+  "mobile_placeholder": "मोबाइल नंबर प्रविष्ट करा",
+  "password_label": "पासवर्ड",
+  "password_placeholder": "पासवर्ड प्रविष्ट करा",
+  "login_success": "लॉगिन यशस्वी ✅",
+  "login_failed": "अवैध वापरकर्ता नाव किंवा पासवर्ड",
+  "footer_text": "&copy; {{year}} कंपनी व्यवस्थापन प्रणाली",
+  "required": "आवश्यक आहे",
+  "mobile_invalid": "मोबाइल नंबर नक्की 10 अंकांचा असावा",
+  "password_required": "पासवर्ड आवश्यक आहे",
+  "server_error": "सर्व्हरशी कनेक्ट करता आले नाही",
+
+  "welcome": "स्वागत आहे, {{roleName}}",
+
+  "dashboard": {
+    "totalEmployees": "एकूण कर्मचारी",
+    "totalDepartments": "एकूण विभाग",
+    "totalHRUsers": "एकूण HR वापरकर्ते",
+    "pendingLeaves": "प्रलंबित सुट्ट्या",
+    "recentLeaves": "अलीकडील सुट्ट्या"
+  },
+
+  "menu": {
+    "dashboard": "डॅशबोर्ड",
+    "users": "वापरकर्ता",
+    "departments": "विभाग",
+    "roles": "भूमिका",
+    "leaves": "सुट्टी प्रकार",
+    "employees": "कर्मचारी",
+    "applyLeave": "सुट्टी अर्ज",
+    "myProfile": "माझी प्रोफाइल"
+  },
+  "employee": {
+  "department": "विभाग",
+  "joiningDate": "सामील होण्याची तारीख",
+  "totalLeaves": "एकूण सुट्ट्या"
+},
+"leave": {
+  "applyLeave": "सुट्टी अर्ज",
+  "leaveType": "सुट्टी प्रकार",
+  "selectLeaveType": "सुट्टी प्रकार निवडा",
+  "fromDate": "सुरुवातीची तारीख",
+  "toDate": "शेवटची तारीख",
+  "reason": "कारण",
+  "reasonPlaceholder": "कारण लिहा",
+  "applyButton": "सुट्टी अर्ज करा",
+  "cancel": "रद्द करा",
+
+  "success": "सुट्टी अर्ज यशस्वी ✅",
+  "error": "सुट्टी अर्ज करताना त्रुटी ❌",
+
+  "errors": {
+    "leaveTypeRequired": "सुट्टी प्रकार आवश्यक आहे",
+    "fromDateRequired": "सुरुवातीची तारीख आवश्यक आहे",
+    "toDateRequired": "शेवटची तारीख आवश्यक आहे",
+    "reasonRequired": "कारण आवश्यक आहे"
+  }
+},
+"leaveTable": {
+  "leaveType": "सुट्टी प्रकार",
+  "fromDate": "सुरुवातीची तारीख",
+  "toDate": "शेवटची तारीख",
+  "status": "स्थिती",
+  "noRecords": "सुट्टी नोंदी उपलब्ध नाहीत",
+  "errorLoading": "डेटा लोड करताना त्रुटी"
+},
+"status": {
+  "approved": "मंजूर ✅",
+  "pending": "प्रलंबित ⏳",
+  "rejected": "नाकारले ❌"
+},
+"pagination": {
+  "prev": "मागे",
+  "next": "पुढे",
+  "page": "पृष्ठ",
+  "of": "पैकी"
+},
+"common": {
+  "loading": "लोड होत आहे..."
+},
+"adminLeave": {
+  "employee": "कर्मचारी",
+  "department": "विभाग",
+  "role": "भूमिका",
+  "status": "स्थिती",
+  "fromDate": "सुरुवातीची तारीख",
+  "toDate": "शेवटची तारीख",
+  "action": "क्रिया",
+  "approve": "मंजूर करा",
+
+  "noRecords": "सुट्टी नोंदी उपलब्ध नाहीत",
+  "errorLoading": "डेटा लोड करताना त्रुटी",
+
+  "invalidId": "अवैध आयडी!",
+  "approveSuccess": "सुट्टी मंजूर झाली ✅",
+  "approveError": "सुट्टी मंजूर करताना त्रुटी ❌"
+},
+"employeeForm": {
+  "name": "नाव",
+  "email": "ईमेल (@gmail.com)",
+  "phone": "फोन",
+  "password": "पासवर्ड",
+  "salary": "पगार",
+  "selectDept": "विभाग निवडा",
+  "selectRole": "भूमिका निवडा",
+  "add": "जोडा",
+  "update": "अपडेट करा",
+  "cancel": "रद्द करा",
+  "added": "कर्मचारी यशस्वीरित्या जोडला ✅",
+  "updated": "कर्मचारी यशस्वीरित्या अपडेट केला ✅",
+  "error": "कर्मचारी जतन करताना त्रुटी",
+  "onlyLetters": "फक्त अक्षरे परवानगी आहेत",
+  "emailRequired": "ईमेल आवश्यक आहे",
+  "invalidEmail": "अवैध ईमेल",
+  "phoneRequired": "फोन आवश्यक आहे",
+  "invalidPhone": "10 अंक आवश्यक आहेत",
+  "salaryRequired": "पगार आवश्यक आहे",
+  "invalidSalary": "अवैध पगार स्वरूप",
+  "dateRequired": "तारीख आवश्यक आहे"
+},
+"employeeList": {
+  "searchPlaceholder": "कर्मचारी शोधा",
+  "search": "शोधा",
+  "loading": "लोड होत आहे...",
+  "name": "नाव",
+  "email": "ईमेल",
+  "phone": "फोन",
+  "department": "विभाग",
+  "role": "भूमिका",
+  "action": "क्रिया",
+  "edit": "संपादन",
+  "delete": "हटवा",
+  "prev": "मागे",
+  "next": "पुढे",
+  "page": "पृष्ठ",
+  "of": "पैकी",
+  "noEmployees": "कर्मचारी आढळले नाहीत",
+  "confirmDelete": "हा कर्मचारी हटवायचा आहे का?",
+  "deleted": "यशस्वीरित्या हटवले ✅",
+  "deleteError": "कर्मचारी हटवताना त्रुटी",
+  "loadError": "कर्मचारी लोड करताना त्रुटी"
+},
+"employeeMaster": {
+  "title": "कर्मचारी व्यवस्थापन"
+},
+"leaveType": {
+  "name": "रजेचा प्रकार नाव",
+  "code": "रजेचा प्रकार कोड",
+  "description": "वर्णन",
+  "add": "जोडा",
+  "update": "अपडेट करा",
+  "cancel": "रद्द करा",
+  "nameRequired": "रजेचा प्रकार नाव आवश्यक आहे",
+  "codeRequired": "रजेचा प्रकार कोड आवश्यक आहे",
+  "added": "रजेचा प्रकार यशस्वीरित्या जोडला ✅",
+  "updated": "रजा अपडेट केली ✅",
+  "error": "रजा जतन करताना त्रुटी"
+},
+ "leaveList": {
+    "searchPlaceholder": "रजा प्रकार शोधा",
+    "search": "शोधा",
+    "loading": "लोड होत आहे...",
+
+    "name": "रजेचा प्रकार",
+    "code": "कोड",
+    "description": "वर्णन",
+    "status": "स्थिती",
+    "action": "कृती",
+
+    "active": "सक्रिय ✅",
+    "inactive": "निष्क्रिय ❌",
+
+    "edit": "संपादित करा",
+    "delete": "हटवा",
+
+    "prev": "मागे",
+    "next": "पुढे",
+    "page": "पृष्ठ",
+    "of": "पैकी",
+
+    "noData": "कोणतेही रजा प्रकार सापडले नाहीत",  
+    "loadError": "रजा प्रकार लोड करताना त्रुटी",
+    "deleteError": "रजा प्रकार हटवताना त्रुटी",
+    "deleted": "यशस्वीरित्या हटवले ✅",
+    "deleteConfirm": "हा रजा प्रकार हटवायचा आहे का?"
+  },
+  "leaveTypes": {
+    "titles": "रजा प्रकार मास्टर"
+  },
+  "department": {
+    "name": "विभागाचे नाव",
+    "code": "विभागाचा कोड",
+    "add": "जोडा",
+    "update": "अपडेट करा",
+    "cancel": "रद्द करा",
+
+    "nameRequired": "विभागाचे नाव आवश्यक आहे",
+    "codeRequired": "विभागाचा कोड आवश्यक आहे",
+
+    "added": "विभाग यशस्वीरित्या जोडला गेला ✅",
+    "updated": "विभाग यशस्वीरित्या अपडेट केला गेला ✅",
+    "error": "विभाग सेव्ह करताना त्रुटी"
+  },
+  "departmentList": {
+    "searchPlaceholder": "विभाग शोधा",
+    "search": "शोधा",
+    "loading": "लोड होत आहे...",
+
+    "name": "विभागाचे नाव",
+    "code": "कोड",
+    "status": "स्थिती",
+    "action": "कृती",
+
+    "active": "सक्रिय ✅",
+    "inactive": "निष्क्रिय ❌",
+
+    "edit": "संपादित करा",
+    "delete": "हटवा",
+
+    "prev": "मागे",
+    "next": "पुढे",
+    "page": "पृष्ठ",
+    "of": "पैकी",
+
+    "noData": "कोणतेही विभाग सापडले नाहीत",
+    "loadError": "विभाग लोड करताना त्रुटी",
+    "deleteError": "विभाग हटवताना त्रुटी",
+    "deleted": "यशस्वीरित्या हटवले ✅",
+    "deleteConfirm": "हा विभाग हटवायचा आहे का?"
+  },
+   "departments": {
+    "titles": "विभाग मास्टर"
+  },
+    "roles": {
+    "name": "भूमिकेचे नाव",
+    "code": "भूमिकेचा कोड",
+    "add": "जोडा",
+    "update": "अपडेट करा",
+    "cancel": "रद्द करा",
+
+    "nameRequired": "भूमिकेचे नाव आवश्यक आहे",
+    "codeRequired": "भूमिकेचा कोड आवश्यक आहे",
+
+    "added": "भूमिका यशस्वीरित्या जोडली गेली ✅",
+    "updated": "भूमिका यशस्वीरित्या अपडेट केली गेली ✅",
+    "error": "भूमिका सेव्ह करताना त्रुटी"
+  },
+  "roleList": {
+    "searchPlaceholder": "भूमिका शोधा",
+    "search": "शोधा",
+    "loading": "लोड होत आहे...",
+
+    "name": "भूमिकेचे नाव",
+    "code": "कोड",
+    "status": "स्थिती",
+    "action": "कृती",
+
+    "active": "सक्रिय ✅",
+    "inactive": "निष्क्रिय ❌",
+
+    "edit": "संपादित करा",
+    "delete": "हटवा",
+
+    "prev": "मागे",
+    "next": "पुढे",
+    "page": "पृष्ठ",
+    "of": "पैकी",
+
+    "noData": "कोणत्याही भूमिका सापडल्या नाहीत",
+    "loadError": "भूमिका लोड करताना त्रुटी",
+    "deleteError": "भूमिका हटवताना त्रुटी",
+    "deleted": "यशस्वीरित्या हटवले ✅",
+    "deleteConfirm": "ही भूमिका हटवायची आहे का?"
+  },
+
+  "roless": {
+    "title": "भूमिका मास्टर"
+  },
+  "user": {
+    "name": "नाव",
+    "mobile": "मोबाईल क्रमांक",
+    "password": "पासवर्ड",
+    "email": "ईमेल",
+    "selectRole": "भूमिका निवडा",
+
+    "add": "जोडा",
+    "update": "अपडेट करा",
+    "cancel": "रद्द करा",
+
+    "title": "वापरकर्ता मास्टर",
+
+    "nameRequired": "नाव आवश्यक आहे",
+    "mobileRequired": "मोबाईल क्रमांक आवश्यक आहे",
+    "mobileInvalid": "योग्य 10 अंकी क्रमांक टाका",
+    "emailRequired": "ईमेल आवश्यक आहे",
+    "emailInvalid": "अवैध ईमेल",
+    "passwordRequired": "पासवर्ड आवश्यक आहे",
+    "passwordMin": "किमान 4 अक्षरे आवश्यक",
+    "roleRequired": "भूमिका निवडा",
+
+    "added": "वापरकर्ता यशस्वीरित्या जोडला गेला ✅",
+    "updated": "वापरकर्ता यशस्वीरित्या अपडेट केला गेला ✅",
+    "error": "वापरकर्ता सेव्ह करताना त्रुटी",
+    "errorLoadRoles": "भूमिका लोड करताना त्रुटी"
+  },
+  "userList": {
+    "searchPlaceholder": "वापरकर्ता शोधा",
+    "search": "शोधा",
+    "loading": "लोड होत आहे...",
+
+    "name": "नाव",
+    "mobile": "मोबाईल",
+    "email": "ईमेल",
+    "role": "भूमिका",
+    "action": "कृती",
+
+    "edit": "संपादित करा",
+    "delete": "हटवा",
+
+    "prev": "मागे",
+    "next": "पुढे",
+    "page": "पृष्ठ",
+    "of": "पैकी",
+
+    "noData": "कोणतेही वापरकर्ते सापडले नाहीत",
+    "loadError": "वापरकर्ते लोड करताना त्रुटी",
+    "deleteError": "वापरकर्ता हटवताना त्रुटी",
+    "deleted": "यशस्वीरित्या हटवले ✅",
+    "deleteConfirm": "हा वापरकर्ता हटवायचा आहे का?"
+  },
+   "employeeForms": {
+  "imageRequired": "प्रतिमा आवश्यक आहे"
+},
+  "loading": "लोड करत आहे",
+  "no_employee_found": "कर्मचारी सापडला नाही",
+  "position": "पद",
+  "phone": "फोन",
+  "email": "ईमेल",
+  "departmentss": "विभाग",  
+  "network_error": "सर्व्हरशी कनेक्ट करता आले नाही",
+  "invalid_credentials": "मोबाईल किंवा पासवर्ड चुकीचा आहे",
+  "internal_server_error": "सर्व्हरवर काहीतरी त्रुटी झाली",
+  "bad_request": "अवैध विनंती",
+  "unknown_error": "अज्ञात त्रुटी आली"
+
+}

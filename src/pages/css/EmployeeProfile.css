@@ -1,0 +1,100 @@
+.employee-card {
+  max-width: 950px;          /* increased width */
+  margin: 20px auto;
+  background: #fdfdfd;       /* light neutral background */
+  border-radius: 20px;       /* smoother corners */
+  border: 2px solid #af4c8e; /* subtle green border around card */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.employee-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.employee-header {
+  display: flex;
+  align-items: center;
+  padding: 30px 35px;
+  background: linear-gradient(135deg, #2e7d32, #66bbb7); /* darker gradient for header */
+  color: #fff;
+}
+
+.employee-img img {
+  width: 150px;          /* bigger image */
+  height: 150px;         /* bigger image */
+  border-radius: 50%;
+  border: 5px solid #f0c4c4; /* thicker border for image */
+  object-fit: cover;
+  margin-right: 30px;
+  transition: transform 0.3s ease;
+}
+
+.employee-img img:hover {
+  transform: scale(1.1);
+}
+
+.employee-basic h2 {
+  font-size: 2rem;       /* bigger name */
+  margin-bottom: 10px;
+  color: #44003b;
+}
+
+.role-badge {
+  background: rgba(255, 255, 255, 0.35);
+  padding: 7px 15px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: black;
+  letter-spacing: 0.5px;
+}
+
+.employee-details {
+  padding: 30px 35px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  color: #923636;  /* darker text for readability */
+  padding: 8px 0;
+  border-bottom: 1px solid #eee; /* subtle divider */
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+/* icon placeholder */
+.detail-row .icon {
+  color: #2e7d32; /* dark green icons */
+  margin-right: 15px;
+  min-width: 22px;
+  font-size: 1.2rem;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .employee-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .employee-img img {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+
+  .employee-details {
+    grid-template-columns: 1fr;
+  }
+}
